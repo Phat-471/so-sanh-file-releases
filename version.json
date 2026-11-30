@@ -1,11 +1,11 @@
-﻿{
+{
   "version": "2.5.0",
   "app_name": "So Sánh File",
-  "release_title": "v2.5.0 - Bản Phát Hành Chính Thức So Sánh File",
-  "release_notes": "- Nhận diện thương hiệu và logo thiết kế mới hiện đại\n- Tên ứng dụng cài đặt chuẩn: So Sánh File\n- Tích hợp tính năng tự động kiểm tra và cập nhật khi có bản mới\n- Tối ưu thuật toán nhận diện sai khác bản vẽ kỹ thuật",
+  "release_title": "v2.5.0 - Bản Phát Hành So Sánh File",
+  "release_notes": "- Nhận diện thương hiệu và logo thiết kế mới hiện đại\n- Tên ứng dụng cài đặt chuẩn: So Sánh File\n- Tích hợp tính năng tự động kiểm tra và cập nhật khi có bản mới\n- Tối ưu giao diện bảng căn chỉnh và điều khiển trực quan\n- Tối ưu thuật toán nhận diện sai khác bản vẽ kỹ thuật",
   "download_url": "https://github.com/Phat-471/so-sanh-file-releases/releases/download/v2.5.0/SoSanhFile-Setup-2.5.0-x64.exe",
   "asset_name": "SoSanhFile-Setup-2.5.0-x64.exe",
-  "sha256": "2fe3aec5f7a2c11f4536bd7acc0f0331bf3f2dd2eafacd5cc68c06cbecf14fdd",
+  "sha256": "BEE0FDEA0D494F811C557B3D4750C944229EFC425A2A95E1D213C04C59F4EC55",
   "mandatory": false,
   "published_at": "2026-11-30"
 }
